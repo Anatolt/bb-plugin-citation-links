@@ -1,0 +1,48 @@
+{
+  "name": "bb-plugin-citation-links",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Turn raw Codex citations into clickable document and file links in BB.",
+  "license": "MIT",
+  "author": "Anatolt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anatolt/bb-plugin-citation-links.git"
+  },
+  "homepage": "https://github.com/Anatolt/bb-plugin-citation-links#readme",
+  "bugs": { "url": "https://github.com/Anatolt/bb-plugin-citation-links/issues" },
+  "keywords": [
+    "bb-plugin", "codex", "citations", "markdown", "documents", "spreadsheets"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Citation Links",
+    "description": "Turn raw Codex citations into clickable document and file links in chat.",
+    "branding": {
+      "icon": "Link"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "screenshots": ["./screenshots/after.jpg", "./screenshots/before.jpg"]
+  },
+  "scripts": { "check": "tsc --noEmit", "test": "tsx --test tests/*.test.tsx" },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "jsdom": "^26.1.0",
+    "@types/jsdom": "^21.1.7",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  }
+}
